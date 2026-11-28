@@ -3,6 +3,7 @@ name = "pulso"
 version = "0.1.0"
 edition = "2024"
 authors = ["Rafael Salas"]
+license = "MIT"
 description = "Monitor del sistema de cristal para Hyprland (Ctrl+Alt+Supr)"
 
 [dependencies]
