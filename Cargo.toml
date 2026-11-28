@@ -1,0 +1,15 @@
+[package]
+name = "pulso"
+version = "0.1.0"
+edition = "2024"
+authors = ["Rafael Salas"]
+description = "Monitor del sistema de cristal para Hyprland (Ctrl+Alt+Supr)"
+
+[dependencies]
+gtk = { version = "0.11.5", package = "gtk4", features = ["v4_16"] }
+gtk4-layer-shell = "0.9.0"
+serde_json = "1"
+libc = "0.2"
+
+[profile.release]
+opt-level = 3
